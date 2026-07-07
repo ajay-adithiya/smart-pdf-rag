@@ -1,0 +1,6 @@
+chromadb==1.0.15
+sentence-transformers==5.0.0
+pypdf==5.8.0
+langchain-text-splitters==0.3.9
+ollama==0.5.1
+numpy==2.3.1
